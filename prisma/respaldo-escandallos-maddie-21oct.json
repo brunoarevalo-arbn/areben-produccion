@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cmubaznqp00005fwak7f2gx11",
+  "nombre": "Bikini Tayra — triangulito con ruedo + bombacha para atar",
+  "nombreComercial": null,
+  "sku": "ZAT-BIK-RAYVIO-001",
+  "marca": "Zattia",
+  "tipoPrenda": "bikini",
+  "proyectoId": null,
+  "notas": "SIN CERRAR (21-oct-2026). Tela (lycra con el ribete adentro + muselina), sublimado, corte y avíos (2 satén + dije) salen de la ficha de corte de cada color. Confección 20,36 min = MEDIDA en la tablet: 1.527 min sobre las 75 bikinis del Lote 1 de las 5 estampadas (collareta 9,9 · cortacollareta 2,3 · remalladora 6,0 · recta 2,1). La tira manual de septiembre se sacó: ya está adentro de la tela de la ficha. Protector $100 y bolsa $700 (Bruno, 21-oct). Finish = pasaje de tiras AFUERA, $300 por prenda (Bruno, 21-oct; adentro lleva ~3 min: VER 3,13 · MAR 2,67). Sin cerrar: congelar cuando ingrese el Lote 1. Fallas 5%: en las TAYRA no hubo (Bruno: se frenó antes de ribetear).",
+  "datos": "{\"version\":4,\"telas\":[{\"nombre\":\"\",\"precioKgNeto\":0,\"fletePercent\":8,\"rindeMetrosKg\":0,\"consumoMetros\":0,\"tipo\":\"tela\"}],\"costoCorte\":450,\"costoTizada\":0,\"costoLavadero\":0,\"tiempoConfeccion\":20.36,\"varios\":[{\"nombre\":\"Protector higiénico (bombacha)\",\"cantidad\":1,\"costoUnitario\":100},{\"nombre\":\"Bolsa\",\"cantidad\":1,\"costoUnitario\":700},{\"nombre\":\"Pasaje de tiras (afuera, finish)\",\"cantidad\":1,\"costoUnitario\":300}],\"avios\":{\"etiquetaPrincipal\":0,\"etiquetaComposicion\":0,\"etiquetaPrincipalId\":null,\"etiquetaComposicionId\":null,\"bolsaPolipropileno\":0,\"tiempoEmbolsado\":0,\"extras\":[]},\"medidasPreLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"medidasPostLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"margenDesarrollo\":10,\"margenFallas\":5,\"costoTelaFicha\":1747.5568751248752,\"costoCorteFicha\":450,\"costoAviosFicha\":778.14,\"costoSublimacionFicha\":675}",
+  "createdAt": "2026-09-21T13:51:08.018Z",
+  "updatedAt": "2026-10-21T19:11:18.551Z"
+ },
+ {
+  "id": "cmvig96sg00009ewar24q5p88",
+  "nombre": "Bikini TAYRA triangulito con ruedo + bombacha para atar · Lunares amarillos sobre chocolate",
+  "nombreComercial": null,
+  "sku": "ZAT-BIK-LUNCH-001",
+  "marca": "Zattia",
+  "tipoPrenda": "bikini",
+  "proyectoId": null,
+  "notas": "SIN CERRAR (21-oct-2026). Tela (lycra con el ribete adentro + muselina), sublimado, corte y avíos (2 satén + dije) salen de la ficha de corte de cada color. Confección 20,36 min = MEDIDA en la tablet: 1.527 min sobre las 75 bikinis del Lote 1 de las 5 estampadas (collareta 9,9 · cortacollareta 2,3 · remalladora 6,0 · recta 2,1). La tira manual de septiembre se sacó: ya está adentro de la tela de la ficha. Protector $100 y bolsa $700 (Bruno, 21-oct). Finish = pasaje de tiras AFUERA, $300 por prenda (Bruno, 21-oct; adentro lleva ~3 min: VER 3,13 · MAR 2,67). Sin cerrar: congelar cuando ingrese el Lote 1. Fallas 5%: en las TAYRA no hubo (Bruno: se frenó antes de ribetear).",
+  "datos": "{\"version\":4,\"telas\":[{\"nombre\":\"\",\"precioKgNeto\":0,\"fletePercent\":8,\"rindeMetrosKg\":0,\"consumoMetros\":0,\"tipo\":\"tela\"}],\"costoCorte\":450,\"costoTizada\":0,\"costoLavadero\":0,\"tiempoConfeccion\":20.36,\"varios\":[{\"nombre\":\"Protector higiénico (bombacha)\",\"cantidad\":1,\"costoUnitario\":100},{\"nombre\":\"Bolsa\",\"cantidad\":1,\"costoUnitario\":700},{\"nombre\":\"Pasaje de tiras (afuera, finish)\",\"cantidad\":1,\"costoUnitario\":300}],\"avios\":{\"etiquetaPrincipal\":0,\"etiquetaComposicion\":0,\"etiquetaPrincipalId\":null,\"etiquetaComposicionId\":null,\"bolsaPolipropileno\":0,\"tiempoEmbolsado\":0,\"extras\":[]},\"medidasPreLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"medidasPostLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"margenDesarrollo\":10,\"margenFallas\":5,\"costoTelaFicha\":1747.5568751248752,\"costoCorteFicha\":450,\"costoAviosFicha\":778.14,\"costoSublimacionFicha\":675}",
+  "createdAt": "2026-10-21T18:32:36.257Z",
+  "updatedAt": "2026-10-21T19:11:19.032Z"
+ },
+ {
+  "id": "cmvig96wt00019ewaqzms11iy",
+  "nombre": "Bikini TAYRA triangulito con ruedo + bombacha para atar · Lunares chocolate sobre celeste",
+  "nombreComercial": null,
+  "sku": "ZAT-BIK-LUNCEL-001",
+  "marca": "Zattia",
+  "tipoPrenda": "bikini",
+  "proyectoId": null,
+  "notas": "SIN CERRAR (21-oct-2026). Tela (lycra con el ribete adentro + muselina), sublimado, corte y avíos (2 satén + dije) salen de la ficha de corte de cada color. Confección 20,36 min = MEDIDA en la tablet: 1.527 min sobre las 75 bikinis del Lote 1 de las 5 estampadas (collareta 9,9 · cortacollareta 2,3 · remalladora 6,0 · recta 2,1). La tira manual de septiembre se sacó: ya está adentro de la tela de la ficha. Protector $100 y bolsa $700 (Bruno, 21-oct). Finish = pasaje de tiras AFUERA, $300 por prenda (Bruno, 21-oct; adentro lleva ~3 min: VER 3,13 · MAR 2,67). Sin cerrar: congelar cuando ingrese el Lote 1. Fallas 5%: en las TAYRA no hubo (Bruno: se frenó antes de ribetear).",
+  "datos": "{\"version\":4,\"telas\":[{\"nombre\":\"\",\"precioKgNeto\":0,\"fletePercent\":8,\"rindeMetrosKg\":0,\"consumoMetros\":0,\"tipo\":\"tela\"}],\"costoCorte\":450,\"costoTizada\":0,\"costoLavadero\":0,\"tiempoConfeccion\":20.36,\"varios\":[{\"nombre\":\"Protector higiénico (bombacha)\",\"cantidad\":1,\"costoUnitario\":100},{\"nombre\":\"Bolsa\",\"cantidad\":1,\"costoUnitario\":700},{\"nombre\":\"Pasaje de tiras (afuera, finish)\",\"cantidad\":1,\"costoUnitario\":300}],\"avios\":{\"etiquetaPrincipal\":0,\"etiquetaComposicion\":0,\"etiquetaPrincipalId\":null,\"etiquetaComposicionId\":null,\"bolsaPolipropileno\":0,\"tiempoEmbolsado\":0,\"extras\":[]},\"medidasPreLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"medidasPostLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"margenDesarrollo\":10,\"margenFallas\":5,\"costoTelaFicha\":1747.5568751248752,\"costoCorteFicha\":450,\"costoAviosFicha\":778.14,\"costoSublimacionFicha\":675}",
+  "createdAt": "2026-10-21T18:32:36.413Z",
+  "updatedAt": "2026-10-21T19:11:19.187Z"
+ },
+ {
+  "id": "cmvig971300029ewaeev9wka2",
+  "nombre": "Bikini TAYRA triangulito con ruedo + bombacha para atar · Cuadrillé rojo",
+  "nombreComercial": null,
+  "sku": "ZAT-BIK-CUADRJ-001",
+  "marca": "Zattia",
+  "tipoPrenda": "bikini",
+  "proyectoId": null,
+  "notas": "SIN CERRAR (21-oct-2026). Tela (lycra con el ribete adentro + muselina), sublimado, corte y avíos (2 satén + dije) salen de la ficha de corte de cada color. Confección 20,36 min = MEDIDA en la tablet: 1.527 min sobre las 75 bikinis del Lote 1 de las 5 estampadas (collareta 9,9 · cortacollareta 2,3 · remalladora 6,0 · recta 2,1). La tira manual de septiembre se sacó: ya está adentro de la tela de la ficha. Protector $100 y bolsa $700 (Bruno, 21-oct). Finish = pasaje de tiras AFUERA, $300 por prenda (Bruno, 21-oct; adentro lleva ~3 min: VER 3,13 · MAR 2,67). Sin cerrar: congelar cuando ingrese el Lote 1. Fallas 5%: en las TAYRA no hubo (Bruno: se frenó antes de ribetear).",
+  "datos": "{\"version\":4,\"telas\":[{\"nombre\":\"\",\"precioKgNeto\":0,\"fletePercent\":8,\"rindeMetrosKg\":0,\"consumoMetros\":0,\"tipo\":\"tela\"}],\"costoCorte\":450,\"costoTizada\":0,\"costoLavadero\":0,\"tiempoConfeccion\":20.36,\"varios\":[{\"nombre\":\"Protector higiénico (bombacha)\",\"cantidad\":1,\"costoUnitario\":100},{\"nombre\":\"Bolsa\",\"cantidad\":1,\"costoUnitario\":700},{\"nombre\":\"Pasaje de tiras (afuera, finish)\",\"cantidad\":1,\"costoUnitario\":300}],\"avios\":{\"etiquetaPrincipal\":0,\"etiquetaComposicion\":0,\"etiquetaPrincipalId\":null,\"etiquetaComposicionId\":null,\"bolsaPolipropileno\":0,\"tiempoEmbolsado\":0,\"extras\":[]},\"medidasPreLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"medidasPostLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"margenDesarrollo\":10,\"margenFallas\":5,\"costoTelaFicha\":1773.938061938062,\"costoCorteFicha\":450,\"costoAviosFicha\":778.14,\"costoSublimacionFicha\":675}",
+  "createdAt": "2026-10-21T18:32:36.567Z",
+  "updatedAt": "2026-10-21T19:11:18.716Z"
+ },
+ {
+  "id": "cmvig975f00039ewaji2thhgh",
+  "nombre": "Bikini TAYRA triangulito con ruedo + bombacha para atar · Rayas celeste y chocolate",
+  "nombreComercial": null,
+  "sku": "ZAT-BIK-RAYCEL-001",
+  "marca": "Zattia",
+  "tipoPrenda": "bikini",
+  "proyectoId": null,
+  "notas": "SIN CERRAR (21-oct-2026). Tela (lycra con el ribete adentro + muselina), sublimado, corte y avíos (2 satén + dije) salen de la ficha de corte de cada color. Confección 20,36 min = MEDIDA en la tablet: 1.527 min sobre las 75 bikinis del Lote 1 de las 5 estampadas (collareta 9,9 · cortacollareta 2,3 · remalladora 6,0 · recta 2,1). La tira manual de septiembre se sacó: ya está adentro de la tela de la ficha. Protector $100 y bolsa $700 (Bruno, 21-oct). Finish = pasaje de tiras AFUERA, $300 por prenda (Bruno, 21-oct; adentro lleva ~3 min: VER 3,13 · MAR 2,67). Sin cerrar: congelar cuando ingrese el Lote 1. Fallas 5%: en las TAYRA no hubo (Bruno: se frenó antes de ribetear).",
+  "datos": "{\"version\":4,\"telas\":[{\"nombre\":\"\",\"precioKgNeto\":0,\"fletePercent\":8,\"rindeMetrosKg\":0,\"consumoMetros\":0,\"tipo\":\"tela\"}],\"costoCorte\":450,\"costoTizada\":0,\"costoLavadero\":0,\"tiempoConfeccion\":20.36,\"varios\":[{\"nombre\":\"Protector higiénico (bombacha)\",\"cantidad\":1,\"costoUnitario\":100},{\"nombre\":\"Bolsa\",\"cantidad\":1,\"costoUnitario\":700},{\"nombre\":\"Pasaje de tiras (afuera, finish)\",\"cantidad\":1,\"costoUnitario\":300}],\"avios\":{\"etiquetaPrincipal\":0,\"etiquetaComposicion\":0,\"etiquetaPrincipalId\":null,\"etiquetaComposicionId\":null,\"bolsaPolipropileno\":0,\"tiempoEmbolsado\":0,\"extras\":[]},\"medidasPreLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"medidasPostLavado\":{\"largo\":0,\"ancho\":0,\"talle\":\"\"},\"margenDesarrollo\":10,\"margenFallas\":5,\"costoTelaFicha\":1747.5568751248752,\"costoCorteFicha\":450,\"costoAviosFicha\":778.14,\"costoSublimacionFicha\":675}",
+  "createdAt": "2026-10-21T18:32:36.723Z",
+  "updatedAt": "2026-10-21T19:11:18.877Z"
+ }
+]
