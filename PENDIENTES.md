@@ -15,6 +15,11 @@ _Última actualización: 2026-09-23_
 > ⛔ pasa por acá: sigue contra GN. Detalle: `~/Documents/erp-monitor/PENDIENTES.md` (19-oct, «LECTOR CON FORMA DE GN»).
 
 
+> 🏁 **29-nov: BOXY CARGADAS EN PROD** (`prisma/boxy-cortes-24-27nov.ts`, corrido por Claude, releído). Cortador NUEVO **Mario** ($500/u). ROJ-001 67 (Fernando 24-nov $450, L1 6·6·6·6) · AMA-001 32 · CAMO-001 40 · CRU-001 24 · ROS-001 28 (L1 3·3·3·3, L2 🙈) · CRUDC-001 16 (todo Lote 1) — todos `STU-REM-*`, Mario 27-nov. Mario YA COBRÓ: validado + pago $70.000 imputado (`prisma/mario-valida-y-pago-boxy-29nov.ts`, cuenta $0; efectivo 28-nov). Fer: roja validada $30.150 + pago a cuenta $40.000 del 28-nov en efectivo ⇒ saldo $141.050 (`prisma/fernando-rojo-y-pagos-28nov.ts`). Colores nuevos CRU / CRUDC.
+
+> 🐞 **Bruno (26-nov, DICTADO): «le mostramos un lote y no aparece en el celu de producción».** Ver el problema;
+> lo ve Bruno (Tablero, board 9, tarjeta 2465). Qué lote, qué celular y cuándo: `¿?`.
+
 > 🗣️ **Bruno (8-oct): REDISEÑO GRANDE de Producción › Órdenes** — «la sección es un desastre total, tiene que
 > ser un gran cambio». Lo que hace ahí todos los días: **mira cortes, costos, tiempo aprox., oculta/muestra
 > lotes de la tablet, imprime etiquetas de corte**, y hoy **saca la info de otras pantallas**. La usan 3-4
@@ -1929,3 +1934,10 @@ jun-2026 (GET sin auth, guards invertidos, descuadres al deshacer producción, p
 - ❓ abiertos: reguladores/argollas ⛔ son avío en el catálogo de producción · CUARVT/FLOVIT terminadas (Marisol) · shorts 5 faltantes + 3 fallados (24-nov) · línea del viaje (aparte) · PRINT cantidad 1 vs 34.
 - 🔑 **COSTO POR PARTE (Bruno 23-nov: «dejala lista, va a servir a futuro»)** = `prisma/costo-por-parte.ts` (sólo lectura): material 49/51 (`PartePrenda`) · minutos por la parte que marcó la tablet, «Compartido» mitad y mitad · dije y protector → bombacha · satén 1 c/u · reguladores/argollas/pasaje → su parte (`--herrajes-corpino`, JULIET 1, SERENA/REBECCA 0,5) · bolsa, terminación, moldería → mitad y mitad · ×desarrollo×fallas. Corpiño + bombacha = bikini exacto (verificado JULIET y SERENA).
 - 📄 Lista de precios para Gestión (precio de lista + costo por artículo, 52 filas): `~/Documents/bikinis-2027/lista-precios-sistema-23nov.csv` — Bruno la EDITÓ y la mandó; el `.py` ya ⛔ la pisa.
+
+## 24-nov — MADDIE Blossom/Watermelon: corte de BOMBACHAS cargado (🏁)
+- Ficha (foto de Bruno): «solo bombachas», bombacha NYA regulable, Fer 17-11, tizada 0,47 × 10 · flores violetas 8·8·4 · cuadrillé rosa y verde 16·16·8.
+- 🏁 `prisma/maddie-bombachas-corte-17nov-24nov.ts --aplicar` (releído: re-correr se planta): FLOVIT y CUARVT corte **validado $0** (Bruno: fue un error, no lo cobró) · CUARVT Lote 1 6·6·2 + Lote 2 10·10·6 🙈 (lo que mandó el taller) · FLOVIT un solo lote (20). Ficha de tela ⛔ tocada.
+- ❓ SERENA Watermelon (CUADRV) Lote 2: taller dice 8·9·3, el sistema da 9·9·1 (fallas L ×4 de la planilla del 30-oct) · las bombachas de la SERENA usadas en las fotos del 12-nov (Blossom S·M·L, Watermelon S·M) ⛔ se repusieron · consumo: ficha MADDIE 0,19 m/u vs corpiño 0,092 + bombacha 0,047 ≈ 0,14.
+- 24-nov, Bruno (por Stefania): lo que pasó el taller ES el Lote 2 · las bombachas SERENA de las fotos ⛔ se reincorporaron ⇒ `prisma/serena-l2-bombachas-a-maddie-fotos-24nov.ts` (falla «Fotos» en Lote 2: FLOVIO 1·1·1, CUADRV 1·1·0), ensayo OK ⇒ FLOVIO L2 5·3·1 ✅ · CUADRV 9·9·1 vs 8·9·3 ❓ (1 S menos, 2 L más). ✅ aplicado por Bruno 24-nov (releído: 5 fallas).
+- 24-nov, Bruno: Lote 1 de las bikinis TODO listo (nada a medias). SERENA Watermelon y el resto de las consultas al taller, más adelante.
