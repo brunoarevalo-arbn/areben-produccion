@@ -417,10 +417,30 @@ export async function ponerEnTaller(
   if (lote.enTaller === enTaller) return lotes;
 
   await tx.lotePlanificado.update({ where: { id: lote.id }, data: { enTaller } });
+
+  // 🔴 El aviso «ya terminé» de la tablet es POR ORDEN y saca la orden ENTERA de la cola
+  // (`colaTablet`). La costurera lo da al terminar el lote que tenía en la mesa —el Lote 1—,
+  // y cuando el taller después le muestra el Lote 2 con el ojo, ese aviso viejo lo seguía
+  // escondiendo: 7-dic, a Marisol no le salían los Lote 2 de Honey, Riviera y Candy, ni las
+  // bermudas lisas, con el 👁 puesto. Mostrar un lote es devolverle la orden: se saca el aviso,
+  // y los lotes que se veían cuando avisó (los que terminó) se ocultan, para que no le
+  // cargue minutos a una bolsa ya cosida.
+  let devuelta = '';
+  if (enTaller && orden.avisoCosturaAt && orden.estado === 'COSTURA') {
+    const terminados = lotes.filter((l) => l.id !== lote.id && l.enTaller);
+    await tx.ordenProduccion.update({ where: { id: ordenId }, data: { avisoCosturaAt: null, avisoCosturaPor: null } });
+    if (terminados.length) {
+      await tx.lotePlanificado.updateMany({ where: { id: { in: terminados.map((l) => l.id) } }, data: { enTaller: false } });
+    }
+    devuelta = ` Se sacó el aviso «terminó» del ${orden.avisoCosturaAt.toISOString().slice(0, 10)}` +
+      `${orden.avisoCosturaPor ? ` (${orden.avisoCosturaPor})` : ''} para que la orden vuelva a la tablet` +
+      `${terminados.length ? `; ${terminados.map((l) => `Lote ${l.numero}`).join(', ')} oculto (ya terminado)` : ''}.`;
+  }
+
   await tx.estadoTransicion.create({
     data: {
       ordenId, estadoAnterior: orden.estado, estadoNuevo: orden.estado, usuarioId: session.id,
-      notas: `Lote ${numero} ${enTaller ? 'visible en la tablet' : 'oculto de la tablet'}.`,
+      notas: `Lote ${numero} ${enTaller ? 'visible en la tablet' : 'oculto de la tablet'}.${devuelta}`,
     },
   });
   return estadoDeLotes(tx, orden);
