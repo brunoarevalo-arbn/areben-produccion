@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { ComprasUnificadasClient } from '@/components/compras/ComprasUnificadasClient';
+import { TicketsSinRevisar } from '@/components/compras/TicketsSinRevisar';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { LoadingState } from '@/components/ui/LoadingState';
 
@@ -15,6 +16,10 @@ export default function ComprasPage() {
         subtitle="Todo lo que le comprás a proveedores: compras de tela (generan stock) y gastos/compras sin stock."
         actions={
           <div className="flex flex-wrap gap-2">
+            <Link href="/tickets"
+              className="border border-stone-200 hover:border-stone-400 text-stone-700 px-4 py-2.5 rounded-xl text-sm font-semibold transition">
+              + Subir ticket
+            </Link>
             <Link href="/inventario/compras/nueva"
               className="border border-stone-200 hover:border-stone-400 text-stone-700 px-4 py-2.5 rounded-xl text-sm font-semibold transition">
               + Compra de tela (stock)
@@ -26,6 +31,7 @@ export default function ComprasPage() {
           </div>
         }
       />
+      <TicketsSinRevisar />
       {/* El filtro va en la query (useSearchParams) → Suspense obligatorio. */}
       <Suspense fallback={<LoadingState />}>
         <ComprasUnificadasClient />

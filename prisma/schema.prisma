@@ -1004,6 +1004,36 @@ model Compra {
   @@map("compras")
 }
 
+// Ticket o factura de una compra, subido en foto por quien compró (Bruno, 8-dic-2026:
+// «que suba foto del ticket»; hasta ahí Stefania lo cargaba por afuera y se perdía).
+// Quien sube pone sólo lo que la foto no dice: si está pagado y para qué es. Proveedor,
+// fecha, total y qué se compró los lee después una sesión desde la foto, propone si es
+// compra de insumos, gasto de producción o gasto de desarrollo, y con el OK de Bruno
+// carga la Compra o el Gasto y deja acá el vínculo (`revisado`, `compraId`/`gastoId`).
+model TicketCompra {
+  id            String     @id @default(cuid())
+  fotos         String[] // URLs de Vercel Blob (una o varias fotos del mismo ticket)
+  estadoPago    EstadoPago // PAGADA o PENDIENTE, lo dice quien sube
+  formaPago     String? // cómo se pagó, si está pagado
+  paraQue       String // marca y producto, con las palabras de quien sube
+  // Lo que se lee de la foto al revisar (para que quien subió vea su monto).
+  proveedorNombre String?
+  total         Decimal?
+  revisado      Boolean    @default(false)
+  revisadoAt    DateTime?
+  revisadoPor   String?
+  destino       String? // 'compra' (insumos al stock) | 'gasto_produccion' | 'gasto_desarrollo'
+  compraId      String?
+  gastoId       String?
+  creadoPor     String // Usuario.id de quien subió
+  creadoPorNombre String
+  creadoAt      DateTime   @default(now())
+
+  @@index([revisado])
+  @@index([creadoPor])
+  @@map("tickets_compra")
+}
+
 model CompraLinea {
   id             String  @id @default(cuid())
   compraId       String

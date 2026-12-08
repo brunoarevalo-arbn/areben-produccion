@@ -79,6 +79,13 @@ const NAV: { label: string; href: string; icon: NavIconName; seccion: string | s
     ],
   },
   {
+    label: 'Subir ticket',
+    href: '/tickets',
+    icon: 'compras',
+    seccion: 'tickets',
+    sub: [],
+  },
+  {
     label: 'Producción',
     href: '/produccion',
     icon: 'produccion',

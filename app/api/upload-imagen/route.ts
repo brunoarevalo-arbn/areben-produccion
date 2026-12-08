@@ -17,6 +17,8 @@ export async function POST(req: NextRequest) {
   if (!archivo.type.startsWith('image/')) return NextResponse.json({ error: 'El archivo no es una imagen' }, { status: 400 });
   if (archivo.size > MAX_BYTES) return NextResponse.json({ error: 'La imagen supera 6 MB' }, { status: 400 });
 
-  const { url } = await put(`estampas/${archivo.name}`, archivo, { access: 'public', addRandomSuffix: true });
+  // Carpeta del blob: sólo de una lista cerrada (los tickets de compra van aparte de las estampas).
+  const carpeta = form.get('carpeta') === 'tickets' ? 'tickets' : 'estampas';
+  const { url } = await put(`${carpeta}/${archivo.name}`, archivo, { access: 'public', addRandomSuffix: true });
   return NextResponse.json({ url }, { status: 201 });
 }

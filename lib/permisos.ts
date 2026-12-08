@@ -15,6 +15,7 @@ export const PERMISOS = [
   { key: 'produccion',    label: 'Producción',    desc: 'Órdenes, cortes, reportes y pagos de corte' },
   { key: 'muestras',      label: 'Retiro de tela', desc: 'Retirar metros de un rollo para muestras (descuenta stock, sin ver costos)' },
   { key: 'gastos',        label: 'Gastos',        desc: 'Gastos del taller' },
+  { key: 'tickets',       label: 'Subir tickets', desc: 'Subir la foto del ticket o la factura de una compra y ver los propios, con su monto' },
   { key: 'costos',        label: 'Costos',        desc: 'Escandallos, costos de costura y productividad' },
   { key: 'precios',       label: 'Precios',       desc: 'Lista de precios, márgenes, comisiones y descuentos' },
   { key: 'proveedores',   label: 'Proveedores',   desc: 'Alta y edición de proveedores (en Compras)' },
