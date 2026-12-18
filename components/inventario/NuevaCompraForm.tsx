@@ -1,5 +1,6 @@
 'use client';
 
+import { FLETE_TELA_DEFAULT } from '@/lib/costos/escandallo';
 import { useState, useEffect, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { NumInput } from '@/components/ui/NumInput';
@@ -58,10 +59,11 @@ export function NuevaCompraForm({ inicial }: { inicial?: InicialCompra }) {
   const [numeroFactura, setNumeroFactura] = useState(inicial?.numeroFactura ?? '');
   const [conIva, setConIva]               = useState(inicial?.conIva ?? true);
   const [totalBruto, setTotalBruto]       = useState(inicial?.totalBruto ?? '');
-  const [fleteModo, setFleteModo]         = useState<'monto' | 'porcentaje'>(inicial?.fleteModo === 'porcentaje' ? 'porcentaje' : 'monto');
+  const [fleteModo, setFleteModo]         = useState<'monto' | 'porcentaje'>(!inicial || inicial.fleteModo === 'porcentaje' ? 'porcentaje' : 'monto');
   // Guarda el número crudo del flete (pesos si modo monto, % si modo porcentaje).
   const [costoEnvio, setCostoEnvio]       = useState(
-    inicial?.fleteModo === 'porcentaje' ? (inicial?.fletePorcentaje ?? '') : (inicial?.costoEnvio ?? ''));
+    !inicial ? String(FLETE_TELA_DEFAULT)
+      : inicial.fleteModo === 'porcentaje' ? (inicial.fletePorcentaje ?? '') : (inicial.costoEnvio ?? ''));
   const [formaPago, setFormaPago]         = useState(inicial?.formaPago ?? '');
   const [estadoPago, setEstadoPago]       = useState(inicial?.estadoPago ?? 'PENDIENTE');
   const [montoPagado, setMontoPagado]     = useState(inicial?.montoPagado ?? '');

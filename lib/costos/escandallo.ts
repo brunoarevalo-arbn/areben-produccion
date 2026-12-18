@@ -86,8 +86,10 @@ export interface Margenes { margenDesarrollo: number; margenFallas: number; }
 
 export const DATOS_VERSION = 4;
 export const MEDIDAS_LAVADO_EMPTY: MedidasLavado = { largo: 0, ancho: 0, talle: '' };
-export const TELA_EMPTY: Tela = { nombre: '', precioKgNeto: 0, fletePercent: 8, rindeMetrosKg: 0, consumoMetros: 0, tipo: 'tela' };
-export const TIRA_EMPTY: Tela = { nombre: '', precioKgNeto: 0, fletePercent: 8, rindeMetrosKg: 0, consumoMetros: 0, tipo: 'tira', anchoTelaM: 0, anchoTiraCm: 0, largoTiraCm: 0, largoVueltaCm: 0, descarteUnionCm: 0, mermaPercent: 0 };
+/** Flete de tela para lo NUEVO (Bruno, 18-dic-2026; antes 8). Lo guardado conserva el suyo. */
+export const FLETE_TELA_DEFAULT = 4;
+export const TELA_EMPTY: Tela = { nombre: '', precioKgNeto: 0, fletePercent: FLETE_TELA_DEFAULT, rindeMetrosKg: 0, consumoMetros: 0, tipo: 'tela' };
+export const TIRA_EMPTY: Tela = { nombre: '', precioKgNeto: 0, fletePercent: FLETE_TELA_DEFAULT, rindeMetrosKg: 0, consumoMetros: 0, tipo: 'tira', anchoTelaM: 0, anchoTiraCm: 0, largoTiraCm: 0, largoVueltaCm: 0, descarteUnionCm: 0, mermaPercent: 0 };
 
 /**
  * Merma de la tira = suma de dos mermas por cada "vuelta" (tramo entre uniones):
